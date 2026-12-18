@@ -14,9 +14,9 @@ const FOOTER_COLS = [
     heading: "About",
     links: [
       { label: "Essence", href: "/about#essence" },
-      { label: "Team", href: "/about#team" },
-      { label: "Services", href: "/about#services" },
-      { label: "Clients", href: "/about#clients" },
+      // { label: "Team", href: "/about#team" },
+      { label: "Services", href: "/about#services" }
+      // { label: "Clients", href: "/about#clients" },
     ],
   },
   {

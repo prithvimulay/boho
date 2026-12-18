@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { label: "Contact", href: "/contact" },
   { label: "Studio", href: "/about#studio" },
   { label: "Services", href: "/about#services" },
-  { label: "Team", href: "/about#team" },
+  // { label: "Team", href: "/about#team" },
 ];
 
 export default function MobileMenu({ open, onClose }) {

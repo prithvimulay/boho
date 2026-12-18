@@ -9,9 +9,9 @@ import { assetUrl } from "@/src/lib/assetUrl";
 
 const ABOUT_ITEMS = [
   { label: "Essence", href: "/about#essence" },
-  { label: "Team", href: "/about#team" },
-  { label: "Services", href: "/about#services" },
-  { label: "Clients", href: "/about#clients" },
+  // { label: "Team", href: "/about#team" },
+  { label: "Services", href: "/about#services" }
+  // { label: "Clients", href: "/about#clients" },
 ];
 
 export default function NavigationBar() {
