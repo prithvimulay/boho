@@ -1,13 +1,11 @@
 import PageHeader from "@/src/components/server/PageHeader";
 import PageTransition from "@/src/components/client/motion/PageTransition";
 import FadeIn from "@/src/components/client/motion/FadeIn";
-import { ESSENCE, SERVICES, TEAM, CLIENTS } from "@/src/lib/about";
-import { assetUrl } from "@/src/lib/assetUrl";
+import { ESSENCE, SERVICES } from "@/src/lib/about";
 
 export const metadata = {
   title: "About — BOHO Studio",
-  description:
-    "Our essence, our team, the services we offer and the clients we work with.",
+  description: "Our essence and the services we offer.",
 };
 
 export default function AboutPage() {
@@ -68,7 +66,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Team */}
+      {/*
       <section id="team" className="max-w-[1400px] mx-auto px-6 py-24 scroll-mt-24">
         <FadeIn>
           <p className="text-xs tracking-widest uppercase text-[var(--color-accent)] mb-12">
@@ -80,7 +78,6 @@ export default function AboutPage() {
             <FadeIn key={member.name} delay={(i % 4) * 0.08}>
               <div>
                 <div className="aspect-square bg-[var(--color-bg-muted)] overflow-hidden mb-4">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={assetUrl(member.photo)}
                     alt={member.name}
@@ -97,7 +94,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Clients */}
       <section
         id="clients"
         className="max-w-[1400px] mx-auto px-6 py-24 scroll-mt-24"
@@ -122,6 +118,7 @@ export default function AboutPage() {
           ))}
         </div>
       </section>
+      */}
     </PageTransition>
   );
 }

@@ -21,12 +21,7 @@ export const SERVICES = [
     title: "Master Planning",
     description:
       "Large-scale planning for developments and hospitality, shaping place as much as building.",
-  },
-  {
-    title: "Project Management",
-    description:
-      "End-to-end delivery, coordinating expert professionals to protect quality and timelines.",
-  },
+  }
 ];
 
 export const TEAM = [
